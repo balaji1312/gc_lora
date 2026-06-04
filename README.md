@@ -40,7 +40,25 @@ Source code for training and decoding models can be found under `/src`:
 
 ## Trained Models
 
-Trained GC-LoRA and LoRA models are released on the [Hugging Face Hub](https://huggingface.co/balaji1312). Links and per-dataset WERs will be added here.
+GC-LoRA fine-tuned Whisper models are released on the [Hugging Face Hub](https://huggingface.co/balaji1312). Each checkpoint bundles the frozen Whisper backbone with the trained GC-LoRA adapter and loads with the code in this repository (see `src/bin/decode_asr.py`).
+
+### MyST (child speech) — across model sizes
+
+|       Model       | MyST test WER |                             Hugging Face                              |
+| :---------------: | :-----------: | :-------------------------------------------------------------------: |
+|   Whisper tiny    |     15.7      |   [model](https://huggingface.co/balaji1312/whisper-tiny-myst-gclora)    |
+|   Whisper base    |     12.2      |   [model](https://huggingface.co/balaji1312/whisper-base-myst-gclora)    |
+|   Whisper small   |      9.6      |   [model](https://huggingface.co/balaji1312/whisper-small-myst-gclora)   |
+|  Whisper medium   |      8.6      |  [model](https://huggingface.co/balaji1312/whisper-medium-myst-gclora)   |
+| Whisper large-v3  |      8.7      | [model](https://huggingface.co/balaji1312/whisper-largev3-myst-gclora)  |
+
+### Whisper-medium — across domains
+
+|         Dataset          | test WER |                             Hugging Face                              |
+| :----------------------: | :------: | :-------------------------------------------------------------------: |
+|      AMI (degraded)      |   11.6   |   [model](https://huggingface.co/balaji1312/whisper-medium-ami-gclora)   |
+| Switchboard (narrowband) |   6.3    |  [model](https://huggingface.co/balaji1312/whisper-medium-swbd-gclora)   |
+|   CORAAL (dialectal)     |   9.9    | [model](https://huggingface.co/balaji1312/whisper-medium-coraal-gclora)  |
 
 ## Citation
 
