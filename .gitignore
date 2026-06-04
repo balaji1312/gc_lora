@@ -1,0 +1,14 @@
+# data and experiment outputs
+/egs/*/data
+/egs/*/exp*
+/egs/*/cached*
+/egs/*/*.log
+cached_whisper_models/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# misc
+.DS_Store
